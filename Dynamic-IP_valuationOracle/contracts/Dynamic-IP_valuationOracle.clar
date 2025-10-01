@@ -47,7 +47,6 @@
     rationale: (string-ascii 200)
   }
 )
-
 ;; Oracle Registry
 (define-map oracles
   { oracle-address: principal }

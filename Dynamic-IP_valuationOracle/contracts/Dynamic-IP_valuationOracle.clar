@@ -261,7 +261,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate IP asset (owner only)
 (define-public (deactivate-ip-asset (ip-id uint))
   (let

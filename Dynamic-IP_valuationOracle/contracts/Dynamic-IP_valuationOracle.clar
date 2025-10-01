@@ -247,7 +247,6 @@
     )
   )
 )
-
 ;; Update oracle reputation (owner only)
 (define-public (update-oracle-reputation (oracle-address principal) (new-score uint))
   (let

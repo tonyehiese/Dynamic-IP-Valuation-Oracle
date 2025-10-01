@@ -275,7 +275,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate oracle
 (define-public (deactivate-oracle)
   (let

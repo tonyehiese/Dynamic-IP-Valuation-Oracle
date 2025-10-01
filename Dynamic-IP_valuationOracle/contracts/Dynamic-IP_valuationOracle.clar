@@ -65,7 +65,6 @@
   { oracle-address: principal }
   { staked: uint }
 )
-
 ;; IP to Latest Valuation mapping
 (define-map ip-latest-valuation
   { ip-id: uint }

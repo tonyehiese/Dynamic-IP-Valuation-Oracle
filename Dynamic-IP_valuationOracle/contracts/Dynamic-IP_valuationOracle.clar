@@ -171,7 +171,6 @@
     (ok oracle-id)
   )
 )
-
 ;; Submit a valuation
 (define-public (submit-valuation 
     (ip-id uint) 

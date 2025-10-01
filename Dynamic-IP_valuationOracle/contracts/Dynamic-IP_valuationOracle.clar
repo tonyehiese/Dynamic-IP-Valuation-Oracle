@@ -138,7 +138,6 @@
     (ok ip-id)
   )
 )
-
 ;; Register as an oracle
 (define-public (register-oracle (oracle-name (string-ascii 100)) (stake-amount uint))
   (let

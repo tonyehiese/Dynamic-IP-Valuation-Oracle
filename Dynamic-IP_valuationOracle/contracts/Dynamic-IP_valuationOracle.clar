@@ -60,7 +60,6 @@
     registered-at: uint
   }
 )
-
 ;; Oracle Stake Holdings
 (define-map oracle-stakes
   { oracle-address: principal }
